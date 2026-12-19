@@ -2,6 +2,8 @@
 
 A production-style, beginner-friendly machine-learning project that estimates delivery time in minutes for food or e-commerce orders. It is designed as a B.Tech AI/ML portfolio project: the code is modular, the pipeline is reusable, and every modelling choice can be explained in an interview.
 
+Live Demo: https://delivery-eta-prediction-6zvdx7d2kwcav4iqnc8hhi.streamlit.app/
+
 > **Dataset notice:** `data/delivery_eta.csv` is completely **synthetic**. It is generated for educational and demonstration purposes; it does not represent data from any real delivery company.
 
 ## Problem Statement
